@@ -1,0 +1,3 @@
+My name is Prateek Verma
+My favourite language is PYTHON/JS
+We learned how to initalise remote repositories and fetch and push data to repositories
